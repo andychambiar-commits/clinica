@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "db-migration",
+  "owner": "globalmpc",
+  "repo": "backendskills",
+  "path": "skills/db-migration",
+  "branch": "main",
+  "sha": "f1e2139bb8ba98c6534b6af3fb63d1240dc9bfac",
+  "source": "manual"
+}
